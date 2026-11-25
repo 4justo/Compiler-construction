@@ -1,0 +1,27 @@
+// Recognize arithmetic expressions with +, -, *, /, and ^.
+%token NUMBER
+%start Expr
+
+%left '+' '-'
+%left '*' '/'
+%right '^'
+
+%%
+
+Expr : Expr '+' Term
+     | Expr '-' Term
+     | Term
+     ;
+
+Term : Term '*' Power
+     | Term '/' Power
+     | Power
+     ;
+
+Power : Primary '^' Power
+      | Primary
+      ;
+
+Primary : NUMBER
+        | '(' Expr ')'
+        ;
