@@ -1,0 +1,14 @@
+// Output created by jacc on Wed Dec 02 10:25:09 EAT 2026
+
+interface ReviewCopyTokens {
+    int ENDINPUT = 0;
+    int NUMBER = 1;
+    int error = 2;
+    // '(' (code=40)
+    // ')' (code=41)
+    // '*' (code=42)
+    // '+' (code=43)
+    // '-' (code=45)
+    // '/' (code=47)
+    // '^' (code=94)
+}
